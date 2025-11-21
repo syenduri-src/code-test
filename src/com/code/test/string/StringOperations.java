@@ -21,11 +21,11 @@ public class StringOperations {
     public String truncateAInFirst2Positions(String str) {
 
         if(str.length()<2)
-            return str.replaceAll("A", "");
+            return str.replace("A", "");
 
         String first2Characters = str.substring(0, 2);
 
-        String first2CharactersUpdated = first2Characters.replaceAll("A", "");
+        String first2CharactersUpdated = first2Characters.replace("A", "");
 
         String restOfTheString = str.substring(2);
 
